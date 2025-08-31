@@ -1,0 +1,131 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+    font-family: tahoma;
+}
+p {
+    margin: 10px auto;
+    text-align: justify;
+    font-size: 18px;
+    max-width: 980px;
+    width: 90%;
+    line-height: 28px;
+}
+.secao1 {
+    background-color:#afddfb;
+    padding: 30px;
+}
+.secao1 img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+.secao1 p {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+.secao1 a {
+    font-size: 18px;
+    color:#1d1d1d;
+    margin: 0 10px;
+    text-decoration: none;
+    border-bottom: 2px solid #1d1d1d;
+}
+.secao2 {
+    margin-top: 50px;
+}
+span {
+font-weight: bold;
+}
+.secao3 h1 {
+    color: #1d1d1d;
+    margin-bottom: 5px;
+}
+.secao3 h2 {
+    color:#1c81c0;
+    margin-top: 0;
+    font-weight: normal;
+}
+.secao3 img {
+    width: 450px;
+}
+.texto-azul {
+color: #1d80c1;
+}
+.secao4 {
+    background-color:#1d80c1;
+    padding: 30px;
+    color: white;
+    }
+   .secao4 h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+   }
+   .secao4 p {
+    font-size: 22px;
+    text-align: center;
+    width: 650px; /*com o valor de 700px, muda a estrutura do paragrafo*/
+    line-height: 42px;
+   }
+   .texto-amarelo{
+    color:#fff81b;
+}
+.secao4 ul {
+    margin: 40px auto;
+    width: 135px;
+    line-height: 45px; 
+    text-align: left;
+    font-size: 22px;
+}
+.secao5 h3 {
+    color:#1c81c0;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.secao5 img {
+     width: 450px;
+}
+.secao6 {
+    background-color: #1d80c1;
+    text-align: center;
+    padding: 30px;
+}
+.secao6 h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color:white;
+}
+.secao6 p {
+    display: inline-block;
+    color:#ffffff;
+    background-color: #000000; /* mudei a cor para escurecer mais o fundo*/
+    padding: 15px;
+    margin: 30px auto;
+    text-align: center;
+    width: auto;
+    max-width: 90%;
+}
+.secao6 ul {
+    list-style: none;
+    margin: 40px auto;
+    width: 210px;
+    padding: 0;
+}
+.secao6 li {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+.secao6 li a {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1d80c1;
+    padding: 2px 5px;
+}
